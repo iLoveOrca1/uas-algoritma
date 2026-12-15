@@ -1,0 +1,10 @@
+9
+BR01;Beras;16000;20
+TL02;Telur 1 Butir;2000;20
+TH03;Teh Celup 1 Kotak;15000;19
+GL04;Gula Pasir 1 Kg;18000;20
+TP04;Tepung Terigu 1kg;12000;20
+GR06;Garam Dapur 500g;4000;47
+MI07;Mie Instan Goreng;3200;4
+KP08;Kopi Bubuk 165g;15000;100
+TK09;Micin;3000;10
