@@ -5,16 +5,26 @@
 #include "transaksi.h"
 #include "file.h"
 #include "ui.h"
+#include "login.h"
 
 #include <stdio.h>
-#include <stdlib.h>
+#include <string.h>
 
 int main(void) {
   int jumlah_barang = 0;
   int penjualan[MAX_BARANG][7] = {{0}};
   struct Barang list_barang[MAX_BARANG];
-  
+  char username[40];
+  char password[40];
+
+
   // Loader bila file ada.
+  load_akun(username, password);
+  if (menu_login(username, password) != 0) {
+    printf("Login gagal. Keluar dari program.\n");
+    return 1;
+  }
+
   loader_penjualan(penjualan, MAX_BARANG, FILE_PENJUALAN, &jumlah_barang);
   loader_barang(list_barang, MAX_BARANG, FILE_BARANG, &jumlah_barang);
   int select;

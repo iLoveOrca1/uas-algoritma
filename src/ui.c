@@ -3,15 +3,15 @@
 #include "config.h"
 
 void main_menu() {
-    printf(
-        "===== TOKO SEJAHTERA =====\n"
-        "1. Kelola Barang (tambah, tampil, cari, ubah)\n"
-        "2. Transaksi Penjualan\n"
-        "3. Laporan Mingguan\n"
-        "4. Simpan Data\n"
-        "0. Keluar (simpan otomatis)\n"
-        "Input option: "
-    );
+	printf(
+		"===== TOKO SEJAHTERA =====\n"
+		"1. Kelola Barang (tambah, tampil, cari, ubah)\n"
+		"2. Transaksi Penjualan\n"
+		"3. Laporan Mingguan\n"
+		"4. Simpan Data\n"
+		"0. Keluar (simpan otomatis)\n"
+		"Input option: "
+	);
 }
 
 void print_tabline(int column, int width) {
