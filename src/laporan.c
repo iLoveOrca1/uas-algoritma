@@ -72,10 +72,10 @@ void tampil_matriks_penjualan(FILE *out, struct Barang list_barang[],
         total_per_hari[h] = 0;
     }
 
-    printf("\n1. MATRIKS PENJUALAN (UNIT TERJUAL PER HARI)\n");
-    printf("+----------+----------------------+-----+-----+-----+-----+-----+-----+-----+-------+\n");
-    printf("| Kode     | Nama Barang          | H1  | H2  | H3  | H4  | H5  | H6  | H7  | Total |\n");
-    printf("+----------+----------------------+-----+-----+-----+-----+-----+-----+-----+-------+\n");
+    fprintf(out, "\n1. MATRIKS PENJUALAN (UNIT TERJUAL PER HARI)\n");
+    fprintf(out, "+----------+----------------------+-----+-----+-----+-----+-----+-----+-----+-------+\n");
+    fprintf(out, "| Kode     | Nama Barang          | H1  | H2  | H3  | H4  | H5  | H6  | H7  | Total |\n");
+    fprintf(out, "+----------+----------------------+-----+-----+-----+-----+-----+-----+-----+-------+\n");
 
     for (i = 0; i < jumlah_barang; i++) {
         int total_per_barang = 0;
@@ -200,12 +200,15 @@ void tampil_barang_terlaris(FILE *out, struct Barang list_barang[],
             break;
         }
         format_rupiah(peringkat[i].total_pendapatan, uang_fmt);
-        fprintf(out, "    %d. [%s] %-25s -> %3d unit (%s)\n",
-                i + 1,
-                list_barang[idx].kode,
-                list_barang[idx].nama,
-                peringkat[i].total_unit,
-                uang_fmt);
+        fprintf(
+            out, 
+            "    %d. [%s] %-25s -> %3d unit (%s)\n",
+            i + 1,
+            list_barang[idx].kode,
+            list_barang[idx].nama,
+            peringkat[i].total_unit,
+            uang_fmt
+        );
     }
 }
 
